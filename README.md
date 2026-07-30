@@ -39,12 +39,4 @@
 
 ---
 
-### 📊 Statistiques GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kephas12345&show_icons=true&theme=radical&hide_border=true" alt="Statistiques GitHub" />
-</p>
-
----
-
 ⭐️ *N'hésitez pas à jeter un œil à mes dépôts et à me contacter pour toute opportunité de stage ou collaboration !*
